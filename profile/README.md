@@ -27,6 +27,10 @@ Every repo uses a fictional company and test data only. Bring your own free acco
 
 Video lessons on YouTube: [@SecureDevHub](https://www.youtube.com/@SecureDevHub)
 
+## Who builds this
+
+Sanjay Shah, Okta Certified Professional, Administrator, Developer and Consultant. [Verify the badges on Credly](https://www.credly.com/users/sanjay-shah.861076ff/badges).
+
 ## Contact
 
 hello@secdevhub.com
